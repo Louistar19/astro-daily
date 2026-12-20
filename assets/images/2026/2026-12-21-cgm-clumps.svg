@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Diagram: CGM clumps feeding inward in the standard model, fleeing outward after black-hole blow-out in the enhanced model">
+<rect width="720" height="360" fill="#0b1026"/>
+<text x="180" y="34" fill="#e8ecff" font-family="sans-serif" font-size="17" text-anchor="middle">Standard FABLE</text>
+<text x="540" y="34" fill="#e8ecff" font-family="sans-serif" font-size="17" text-anchor="middle">FABLE-SE (early, fast BH growth)</text>
+<circle cx="180" cy="190" r="120" fill="none" stroke="#3d4a8a" stroke-dasharray="5 6"/>
+<circle cx="540" cy="190" r="120" fill="none" stroke="#3d4a8a" stroke-dasharray="5 6"/>
+<circle cx="180" cy="190" r="34" fill="#f4c95d"/><circle cx="180" cy="190" r="7" fill="#111"/>
+<circle cx="540" cy="190" r="34" fill="#f4c95d"/><circle cx="540" cy="190" r="10" fill="#111"/>
+<g fill="#7fd4ff"><circle cx="95" cy="120" r="9"/><circle cx="270" cy="110" r="8"/><circle cx="255" cy="270" r="9"/><circle cx="100" cy="265" r="8"/></g>
+<g fill="#ff9d7f"><circle cx="445" cy="105" r="9"/><circle cx="640" cy="100" r="8"/><circle cx="650" cy="275" r="9"/><circle cx="440" cy="280" r="8"/><circle cx="545" cy="75" r="7"/><circle cx="430" cy="190" r="7"/></g>
+<g stroke="#7fd4ff" stroke-width="3" marker-end="url(#a)"><line x1="110" y1="132" x2="148" y2="162"/><line x1="255" y1="122" x2="216" y2="158"/><line x1="240" y1="256" x2="210" y2="222"/><line x1="115" y1="252" x2="150" y2="220"/></g>
+<g stroke="#ff9d7f" stroke-width="3" marker-end="url(#b)"><line x1="505" y1="150" x2="462" y2="118"/><line x1="578" y1="152" x2="622" y2="115"/><line x1="580" y1="228" x2="628" y2="258"/><line x1="502" y1="230" x2="458" y2="262"/></g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#7fd4ff"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#ff9d7f"/></marker></defs>
+<text x="180" y="338" fill="#aebaff" font-family="sans-serif" font-size="14" text-anchor="middle">clumps mostly drift inward — feeding</text>
+<text x="540" y="338" fill="#ffc4ae" font-family="sans-serif" font-size="14" text-anchor="middle">more, denser, metal-rich clumps flee outward</text>
+</svg>
