@@ -17,6 +17,11 @@ Built from [Astrobites](https://astrobites.org/) and
 learners around the world — English first, with a Chinese companion
 column, vocabulary, and concept figures.
 
+> **Latest issue · 2026-12-21 (the solstice)**
+> 🔭 Professional: [Feeding or Fleeing?](content/en/professional/2026/2026-12-21-feeding-or-fleeing.md) · [中文对照](content/zh-CN/professional/2026/2026-12-21-feeding-or-fleeing.md)
+> ✨ Popular: [The Sunset That Wanders](content/en/popular/2026/2026-12-21-solstice-sunsets.md) · [中文对照](content/zh-CN/popular/2026/2026-12-21-solstice-sunsets.md)
+> 🌌 [Join today's check-in](https://github.com/Louistar19/astro-daily/discussions/3) ([Daily Check-in category](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in))
+
 > Personal, non-commercial study project. Not affiliated with or endorsed
 > by Astrobites or NASA. See [COPYRIGHT.md](COPYRIGHT.md).
 
@@ -64,17 +69,21 @@ translation are human-edited before anything moves into `content/`.
 NASA_API_KEY=your_key python3 scripts/fetch_sources.py
 ```
 
-A GitHub Actions schedule lives in `.github/workflows/daily-inbox.yml`
-(set the `NASA_API_KEY` repository secret).
+To run it daily on GitHub Actions, create
+`.github/workflows/daily-inbox.yml` manually and set the `NASA_API_KEY`
+repository secret — step-by-step in
+[docs/setup-actions.md](docs/setup-actions.md).
 
 ## One trunk, three branches
 
 - **Trunk** — `content/en/`: the English mainline for global readers.
 - **Language branch** — `content/zh-CN/`: Chinese companion today;
   community language packs (`ja/`, `es/`, …) tomorrow.
-- **Ritual branch** — `community/` + GitHub Discussions: one check-in
-  thread per day, readers worldwide retelling, collecting words, asking
-  questions. See [docs/community-guide.md](docs/community-guide.md).
+- **Ritual branch** — `community/` + GitHub Discussions: a single
+  [Daily Check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)
+  category holds everything — one check-in thread per day, plus
+  questions, vocabulary, visualizations, and life. One sky, one room.
+  See [docs/community-guide.md](docs/community-guide.md).
 - **Visual branch** — `video/`: popular-track explainers as short
   visualized videos; scripts and subtitles live here, episodes live
   on video platforms.
