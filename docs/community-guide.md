@@ -47,20 +47,15 @@ Rules of the ritual:
   APOD red-status images stay as links even in discussion posts.
 - Correct kindly, cite sources, assume curiosity.
 
-## Discussion categories to create (repo Settings → Discussions)
+## One discussion space
 
-| Category | Slug | Format | Purpose |
-|---|---|---|---|
-| Daily Check-in | `daily-check-in` | Open-ended | one thread per day, form-guided |
-| Professional Track | `professional-track` | Q&A | paper questions, methods, results |
-| Popular Track | `popular-track` | Open-ended | APOD wonder, analogies, questions |
-| Vocabulary | `vocabulary` | Q&A | terms, translations, usage |
-| Show Your Visualization | `show-your-visualization` | Open-ended | reader-made diagrams & videos |
-| Announcements | `announcements` | Announcement | maintainers only |
+There is exactly **one** category: **Daily Check-in**
+(slug `daily-check-in`, Open-ended). Everything lives there — check-ins,
+paper questions, vocabulary, visualizations, announcements, and anything
+else readers wish to share. No fine-grained sorting: one sky, one room.
 
-The template filename must match the category slug, or the form will not
-appear. Enable Discussions after creating the repository, then create
-the categories above.
+The template filename `.github/DISCUSSION_TEMPLATE/daily-check-in.yml`
+must match the category slug, or the form will not appear.
 
 ## Optional: permanent reading logs
 

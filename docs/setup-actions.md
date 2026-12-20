@@ -43,6 +43,6 @@ jobs:
 ```
 
 Also enable Discussions (Settings → General → Features → Discussions)
-and create the categories listed in `docs/community-guide.md`.
+and create the single Daily Check-in category (see `docs/community-guide.md`).
 The leftover `.github/workflows/bootstrap.yml` can be deleted anytime;
 it only runs when edited or manually dispatched.
