@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="292" viewBox="0 0 880 292" font-family="sans-serif">
+<rect width="880" height="292" fill="#0b1026"/>
+<text x="28" y="52" font-size="26" fill="#f2f5ff" font-weight="bold">直径对比：地球 · 木星 · 太阳</text>
+<text x="28" y="74" font-size="14" fill="#9fb2d8">对数标尺 · 单位：km · 自绘示意图</text>
+<text x="28" y="110" font-size="18" fill="#f2f5ff">地球</text>
+<rect x="170" y="90" width="60" height="28" rx="6" fill="#4da3ff"/>
+<text x="242" y="110" font-size="16" fill="#c9d6f2">12,742 km</text>
+<text x="28" y="174" font-size="18" fill="#f2f5ff">木星</text>
+<rect x="170" y="154" width="295" height="28" rx="6" fill="#ffb454"/>
+<text x="477" y="174" font-size="16" fill="#c9d6f2">139,820 km</text>
+<text x="28" y="238" font-size="18" fill="#f2f5ff">太阳</text>
+<rect x="170" y="218" width="520" height="28" rx="6" fill="#7ee0a3"/>
+<text x="702" y="238" font-size="16" fill="#c9d6f2">1,392,700 km</text>
+</svg>

@@ -1,0 +1,70 @@
+# Form for the "Daily Check-in" discussion category.
+# The filename must match the category slug (daily-check-in).
+# Diary-style check-in: EVERY field is optional. Showing up counts.
+title: "[Check-in] YYYY-MM-DD — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🌌 **Daily check-in · 每日打卡日记**
+        Everything below is optional — fill in as much or as little as
+        you like. Even an empty check-in counts: you were here, under
+        the same sky. 全部可选项，留个脚印也算打卡。
+        English if you can, any language if not.
+        Please link copyrighted images instead of uploading them.
+  - type: input
+    id: date
+    attributes:
+      label: Date · 日期
+      placeholder: "2026-12-21"
+  - type: input
+    id: location
+    attributes:
+      label: Reading from · 在哪里读
+      placeholder: "Nanjing, China"
+  - type: input
+    id: weather
+    attributes:
+      label: Weather & sky · 天气与天空
+      placeholder: "Clear and cold, Orion already up 🌠 / 晴，猎户座已经升起来了"
+  - type: input
+    id: mood
+    attributes:
+      label: Mood · 心情
+      placeholder: "Quietly amazed / 有点累，但被星云治愈了"
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track · 轨道
+      options:
+        - Professional (Astrobites)
+        - Popular (APOD)
+        - Both
+        - Just passing by
+  - type: dropdown
+    id: language
+    attributes:
+      label: I read in · 阅读语言
+      options:
+        - English
+        - English + 中文对照
+        - 中文
+        - Other
+  - type: input
+    id: new-word
+    attributes:
+      label: One new word · 今日新词
+      placeholder: "metallicity — share of elements heavier than helium"
+  - type: textarea
+    id: diary
+    attributes:
+      label: Today's diary · 今天的日记
+      description: >-
+        One big open page: retell today's piece in your own words, ask
+        the question it left you with, note a sentence you loved, a
+        connection to your life — anything you want to record.
+        复述、问题、感想、想记录的一切，都写在这一栏。
+      placeholder: |
+        Today I read about…
+        今天读到的是……
+        A question I still have: …

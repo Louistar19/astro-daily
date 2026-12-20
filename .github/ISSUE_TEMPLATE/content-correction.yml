@@ -1,0 +1,22 @@
+name: Content correction
+description: Report a scientific, translation, or link error
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File or URL
+      placeholder: "content/en/professional/2026/2026-12-21-slug.md"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix and source
