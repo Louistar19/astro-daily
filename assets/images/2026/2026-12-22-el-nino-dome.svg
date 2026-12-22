@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-label="Diagram: El Niño warm sunset air versus VLT dome cooling limit of 16 degrees causing turbulence">
+<rect width="720" height="340" fill="#0e1430"/>
+<text x="360" y="40" fill="#e8ecff" font-family="sans-serif" font-size="18" text-anchor="middle">Warm El Niño sunset vs the dome's 16°C cooling limit</text>
+<path d="M140 250 A120 120 0 0 1 380 250 Z" fill="#2a3a7a" stroke="#8fa3ff" stroke-width="3"/>
+<rect x="245" y="185" width="30" height="65" fill="#f4c95d" transform="rotate(-25 260 250)"/>
+<text x="260" y="290" fill="#aebaff" font-family="sans-serif" font-size="15" text-anchor="middle">VLT dome, Paranal</text>
+<text x="260" y="150" fill="#e8ecff" font-family="sans-serif" font-size="16" text-anchor="middle">cooled to ≤16°C</text>
+<g font-family="sans-serif" font-size="16" fill="#ffb59d"><text x="500" y="130">outside air &gt;16°C</text><text x="500" y="160">on 20–25% of sunsets</text><text x="500" y="190">(2018–19 El Niño)</text></g>
+<path d="M400 170 q30 -18 60 0 q30 18 60 0" fill="none" stroke="#ff9d7f" stroke-width="3"/>
+<text x="500" y="245" fill="#ffc4ae" font-family="sans-serif" font-size="15">temperature gap → turbulence → blurrier images</text>
+</svg>

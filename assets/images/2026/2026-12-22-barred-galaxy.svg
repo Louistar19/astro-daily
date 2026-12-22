@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Diagram: a galaxy central bar funnelling gas inward to an accretion disk and supermassive black hole">
+<rect width="720" height="360" fill="#0b1026"/>
+<g fill="none" stroke="#7fd4ff" stroke-width="10" stroke-linecap="round" opacity="0.85">
+<path d="M360 180 C 500 120, 620 150, 650 60"/><path d="M360 180 C 220 240, 100 210, 70 300"/></g>
+<rect x="220" y="168" width="280" height="24" rx="12" fill="#f4c95d"/>
+<circle cx="360" cy="180" r="34" fill="none" stroke="#ff9d7f" stroke-width="8"/>
+<circle cx="360" cy="180" r="13" fill="#000" stroke="#fff" stroke-width="2"/>
+<g stroke="#ffd98a" stroke-width="3" marker-end="url(#a)"><line x1="250" y1="150" x2="315" y2="168"/><line x1="470" y1="210" x2="405" y2="192"/></g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#ffd98a"/></marker></defs>
+<g font-family="sans-serif" font-size="15" fill="#e8ecff" text-anchor="middle">
+<text x="360" y="130">central bar = conveyor belt</text>
+<text x="360" y="255">accretion disk</text>
+<text x="360" y="322">supermassive black hole, spinning near light speed</text>
+<text x="610" y="45" fill="#aebaff">spiral arm</text></g>
+</svg>

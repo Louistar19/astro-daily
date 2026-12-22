@@ -17,10 +17,10 @@ Built from [Astrobites](https://astrobites.org/) and
 learners around the world — English first, with a Chinese companion
 column, vocabulary, and concept figures.
 
-> **Latest issue · 2026-12-21 (the solstice)**
-> 🔭 Professional: [Feeding or Fleeing?](content/en/professional/2026/2026-12-21-feeding-or-fleeing.md) · [中文对照](content/zh-CN/professional/2026/2026-12-21-feeding-or-fleeing.md)
-> ✨ Popular: [The Sunset That Wanders](content/en/popular/2026/2026-12-21-solstice-sunsets.md) · [中文对照](content/zh-CN/popular/2026/2026-12-21-solstice-sunsets.md)
-> 🌌 [Join today's check-in](https://github.com/Louistar19/astro-daily/discussions/3) ([Daily Check-in category](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in))
+> **Latest issue · 2026-12-22**
+> 🔭 Professional: [El Niño in the Atacama](content/en/professional/2026/2026-12-22-el-nino-atacama.md) · [中文对照](content/zh-CN/professional/2026/2026-12-22-el-nino-atacama.md)
+> ✨ Popular: [NGC 1365: The Galaxy With a Conveyor Belt](content/en/popular/2026/2026-12-22-ngc-1365.md) · [中文对照](content/zh-CN/popular/2026/2026-12-22-ngc-1365.md)
+> 🌌 [Join the Daily Check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)
 
 > Personal, non-commercial study project. Not affiliated with or endorsed
 > by Astrobites or NASA. See [COPYRIGHT.md](COPYRIGHT.md).
