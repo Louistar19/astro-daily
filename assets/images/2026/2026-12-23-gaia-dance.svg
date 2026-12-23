@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-label="Diagram: stars tracing small yearly parallax ellipses plus steady proper motion drift">
+<rect width="720" height="340" fill="#0b1026"/>
+<g fill="none" stroke="#7fd4ff" stroke-width="2.5"><ellipse cx="180" cy="150" rx="70" ry="30"/><ellipse cx="400" cy="110" rx="50" ry="22"/><ellipse cx="560" cy="210" rx="85" ry="36"/></g>
+<g fill="#ffd98a"><circle cx="245" cy="140" r="7"/><circle cx="445" cy="102" r="6"/><circle cx="640" cy="198" r="8"/></g>
+<g stroke="#ff9d7f" stroke-width="3"><line x1="110" y1="230" x2="250" y2="230"/><line x1="350" y1="170" x2="470" y2="170"/><line x1="475" y1="285" x2="650" y2="285"/></g>
+<g font-family="sans-serif" font-size="16" fill="#e8ecff" text-anchor="middle">
+<text x="360" y="45">Every star dances a tiny yearly ellipse (parallax)</text>
+<text x="360" y="320">…while drifting steadily across the sky (proper motion)</text></g>
+</svg>

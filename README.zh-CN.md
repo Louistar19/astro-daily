@@ -12,9 +12,9 @@
 
 同一片天空下，一天，一次小小的记录。
 
-> **最新一期 · 2026-12-22**
-> 🔭 专业轨：[El Niño in the Atacama](content/en/professional/2026/2026-12-22-el-nino-atacama.md) · [中文对照](content/zh-CN/professional/2026/2026-12-22-el-nino-atacama.md)
-> ✨ 科普轨：[NGC 1365：一座自带传送带的星系](content/en/popular/2026/2026-12-22-ngc-1365.md) · [中文对照](content/zh-CN/popular/2026/2026-12-22-ngc-1365.md)
+> **最新一期 · 2026-12-23**
+> 🔭 专业轨：[The Neighbourhood Microblazar](content/en/professional/2026/2026-12-23-microblazar.md) · [中文对照](content/zh-CN/professional/2026/2026-12-23-microblazar.md)
+> ✨ 科普轨：[星星跳舞，也唱歌：Gaia](content/en/popular/2026/2026-12-23-gaia-stars-sing.md) · [中文对照](content/zh-CN/popular/2026/2026-12-23-gaia-stars-sing.md)
 > 🌌 [来 Daily Check-in 坐坐](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)
 
 > 这是个人非商业的学习与分享项目，与 Astrobites、NASA 没有隶属或背书关系。版权规则见 [COPYRIGHT.md](COPYRIGHT.md)。
