@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Diagram: supernova remnant bubble with empty centre and three hypotheses">
+<rect width="720" height="360" fill="#0b1026"/>
+<ellipse cx="300" cy="175" rx="190" ry="130" fill="none" stroke="#ff7f7f" stroke-width="10" opacity="0.8"/>
+<path d="M180 120 q80 -50 170 -10 M170 240 q100 60 220 10" fill="none" stroke="#7fd4ff" stroke-width="6" opacity="0.8"/>
+<text x="300" y="190" fill="#fff" font-family="sans-serif" font-size="44" text-anchor="middle">?</text>
+<g font-family="sans-serif" font-size="16" fill="#e8ecff">
+<text x="300" y="335" text-anchor="middle" fill="#ffb3b3">red hydrogen bubble · blue oxygen wisps · empty centre</text>
+<text x="530" y="110">kicked out?</text><text x="530" y="180">different supernova?</text><text x="530" y="250">hiding, too faint?</text></g>
+<g stroke="#ffd98a" stroke-dasharray="5 5"><line x1="340" y1="160" x2="520" y2="108"/><line x1="345" y1="180" x2="520" y2="178"/><line x1="340" y1="200" x2="520" y2="248"/></g>
+</svg>
