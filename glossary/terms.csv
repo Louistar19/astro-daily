@@ -17,3 +17,7 @@ paleo-detector,古探测器,mineral recording particle tracks over geological ti
 fission track,裂变径迹,damage trail from nuclear fission,fission track dating,geology,2026-12-24
 supernova remnant,超新星遗迹,expanding debris of an exploded star,old supernova remnant,supernovae,2026-12-24
 core-collapse,核心坍缩,collapse of a massive star core,core-collapse supernova,supernovae,2026-12-24
+limb darkening,临边昏暗,star disk darker at edges,limb darkening law,stars,2026-12-25
+transit light curve,凌星光变曲线,brightness dip as planet crosses star,Kepler light curve,exoplanets,2026-12-25
+star cluster,星团,group of stars born together,young star cluster,stars,2026-12-25
+false color,假彩色,assigned colors for invisible light,false-color image,imaging,2026-12-25

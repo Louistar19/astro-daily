@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-24 · Christmas Eve — reading traces**
+**2026-12-25 · Christmas — how stars shine**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [Looking Down to Look Up](content/en/professional/2026/2026-12-24-paleo-detectors.md) | [低头看石头，抬头看天](content/zh-CN/professional/2026/2026-12-24-paleo-detectors.md) |
-| ✨ Popular | [The Missing Corpse](content/en/popular/2026/2026-12-24-missing-corpse.md) | [失踪的尸体](content/zh-CN/popular/2026/2026-12-24-missing-corpse.md) |
+| 🔭 Professional | [Shady Edges: Limb Darkening](content/en/professional/2026/2026-12-25-limb-darkening.md) | [边缘发暗的星星](content/zh-CN/professional/2026/2026-12-25-limb-darkening.md) |
+| ✨ Popular | [A Christmas Tree of Young Stars](content/en/popular/2026/2026-12-25-christmas-tree-cluster.md) | [一棵由年轻恒星挂成的圣诞树](content/zh-CN/popular/2026/2026-12-25-christmas-tree-cluster.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 

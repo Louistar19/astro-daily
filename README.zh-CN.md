@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-24 · 平安夜——读痕迹**
+**2026-12-25 · 圣诞——星星怎么发光**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Looking Down to Look Up](content/en/professional/2026/2026-12-24-paleo-detectors.md) | [低头看石头，抬头看天](content/zh-CN/professional/2026/2026-12-24-paleo-detectors.md) |
-| ✨ 科普轨 | [The Missing Corpse](content/en/popular/2026/2026-12-24-missing-corpse.md) | [失踪的尸体](content/zh-CN/popular/2026/2026-12-24-missing-corpse.md) |
+| 🔭 专业轨 | [Shady Edges: Limb Darkening](content/en/professional/2026/2026-12-25-limb-darkening.md) | [边缘发暗的星星](content/zh-CN/professional/2026/2026-12-25-limb-darkening.md) |
+| ✨ 科普轨 | [A Christmas Tree of Young Stars](content/en/popular/2026/2026-12-25-christmas-tree-cluster.md) | [一棵由年轻恒星挂成的圣诞树](content/zh-CN/popular/2026/2026-12-25-christmas-tree-cluster.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 

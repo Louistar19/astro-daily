@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-label="Diagram: star disk bright centre dark limb, magnetic field brightening limb">
+<rect width="720" height="320" fill="#0b1026"/>
+<defs><radialGradient id="g"><stop offset="0%" stop-color="#fff3c4"/><stop offset="70%" stop-color="#f4c95d"/><stop offset="100%" stop-color="#8a5a1d"/></radialGradient>
+<radialGradient id="h"><stop offset="0%" stop-color="#fff3c4"/><stop offset="80%" stop-color="#ffd98a"/><stop offset="100%" stop-color="#c98a2d"/></radialGradient></defs>
+<circle cx="180" cy="150" r="95" fill="url(#g)"/><circle cx="520" cy="150" r="95" fill="url(#h)"/>
+<g font-family="sans-serif" font-size="16" fill="#e8ecff" text-anchor="middle">
+<text x="180" y="280">no magnetic field: limb too dark</text>
+<text x="520" y="280">~100 G field: limb brightens, matches Kepler</text>
+<text x="360" y="40">Limb darkening, with and without magnetism</text></g>
+</svg>
