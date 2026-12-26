@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Diagram: JWST timeline from Christmas 2021 launch to five years at L2">
+<rect width="720" height="360" fill="#0b1026"/>
+<g fill="#e8ecff"><circle cx="80" cy="60" r="2"/><circle cx="640" cy="50" r="2"/><circle cx="520" cy="90" r="1.6"/><circle cx="180" cy="110" r="1.6"/><circle cx="700" cy="140" r="1.8"/></g>
+<line x1="70" y1="210" x2="650" y2="210" stroke="#7fd4ff" stroke-width="3"/>
+<g font-family="sans-serif" font-size="15" fill="#e8ecff" text-anchor="middle">
+<circle cx="110" cy="210" r="10" fill="#ffd98a"/><text x="110" y="180">2021-12-25</text><text x="110" y="245">Christmas launch</text><text x="110" y="265">Kourou / Baltimore</text>
+<circle cx="300" cy="210" r="10" fill="#ff9d7f"/><text x="300" y="180">6 months</text><text x="300" y="245">commissioning</text><text x="300" y="265">18 mirrors co-phased</text>
+<circle cx="480" cy="210" r="10" fill="#b79dff"/><text x="480" y="180">at L2</text><text x="480" y="245">MIRI + wavefront</text><text x="480" y="265">sensing &amp; control</text>
+<circle cx="630" cy="210" r="12" fill="#7fd4ff"/><text x="620" y="180">2026-12-25</text><text x="620" y="245">five years</text><text x="620" y="265">~10,000 people</text>
+<text x="360" y="330" font-size="16">co-phasing the mirrors — and the people</text>
+</g>
+<g transform="translate(430,60)"><polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#f4c542" stroke="#c9971c"/><polygon points="52,-28 76,-14 76,14 52,28 28,14 28,-14" fill="#f4c542" stroke="#c9971c" transform="translate(-26,44)"/></g>
+</svg>

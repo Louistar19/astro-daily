@@ -21,3 +21,12 @@ limb darkening,临边昏暗,star disk darker at edges,limb darkening law,stars,2
 transit light curve,凌星光变曲线,brightness dip as planet crosses star,Kepler light curve,exoplanets,2026-12-25
 star cluster,星团,group of stars born together,young star cluster,stars,2026-12-25
 false color,假彩色,assigned colors for invisible light,false-color image,imaging,2026-12-25
+commissioning,调试启用,testing and tuning a new instrument before science,six months of commissioning,instrumentation,2026-12-26
+wavefront sensing,波前传感,measuring how light waves are distorted,wavefront sensing and control,instrumentation,2026-12-26
+telemetry,遥测,data sent back from a spacecraft,telemetry from L2,spacecraft,2026-12-26
+anomaly,异常,an unexpected fault or behaviour,injected anomalies in rehearsals,operations,2026-12-26
+co-phasing,共相位对齐,aligning mirror segments to act as one,co-phasing the mirrors,instrumentation,2026-12-26
+mid-infrared,中红外,infrared light ~5-28 micrometres,MIRI mid-infrared instrument,instrumentation,2026-12-26
+star forming region,恒星形成区,cloud where new stars are born,S106 star forming region,stars,2026-12-26
+ionize,电离,strip electrons from atoms with energetic light,UV light ionizes the gas,nebulae,2026-12-26
+emission nebula,发射星云,gas glowing after being energized,glowing emission nebula wings,nebulae,2026-12-26

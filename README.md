@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-25 · Christmas — how stars shine**
+**2026-12-26 · Five years at L2, and a snow angel**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [Shady Edges: Limb Darkening](content/en/professional/2026/2026-12-25-limb-darkening.md) | [边缘发暗的星星](content/zh-CN/professional/2026/2026-12-25-limb-darkening.md) |
-| ✨ Popular | [A Christmas Tree of Young Stars](content/en/popular/2026/2026-12-25-christmas-tree-cluster.md) | [一棵由年轻恒星挂成的圣诞树](content/zh-CN/popular/2026/2026-12-25-christmas-tree-cluster.md) |
+| 🔭 Professional | [Five Years at L2](content/en/professional/2026/2026-12-26-five-years-at-l2.md) | [在 L2 的五年](content/zh-CN/professional/2026/2026-12-26-five-years-at-l2.md) |
+| ✨ Popular | [A Snow Angel With Two Glowing Wings](content/en/popular/2026/2026-12-26-snow-angel-s106.md) | [一位展开双翼的雪天使](content/zh-CN/popular/2026/2026-12-26-snow-angel-s106.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 

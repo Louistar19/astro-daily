@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="Diagram: central young star IRS4 with two ionized gas wings and purple X-ray dots">
+<rect width="720" height="360" fill="#0b1026"/>
+<path d="M360 180 C260 90 130 80 70 130 C150 210 260 215 360 195 Z" fill="#7fb2ff" opacity="0.75"/>
+<path d="M360 180 C460 90 590 80 650 130 C570 210 460 215 360 195 Z" fill="#7fb2ff" opacity="0.75"/>
+<path d="M360 195 C330 250 330 300 360 330 C390 300 390 250 360 195 Z" fill="#c98a5a" opacity="0.8"/>
+<circle cx="360" cy="182" r="20" fill="#fff3c4"/><circle cx="360" cy="182" r="34" fill="none" stroke="#ffd98a" stroke-width="2" opacity="0.7"/>
+<g fill="#c77dff"><circle cx="180" cy="140" r="6"/><circle cx="250" cy="120" r="5"/><circle cx="470" cy="115" r="6"/><circle cx="545" cy="145" r="5"/><circle cx="320" cy="90" r="4"/><circle cx="410" cy="85" r="4"/><circle cx="140" cy="185" r="4"/><circle cx="585" cy="190" r="4"/></g>
+<g font-family="sans-serif" font-size="16" fill="#e8ecff" text-anchor="middle">
+<text x="360" y="150">IRS4 · ~20 solar masses · ~100,000 yr</text>
+<text x="360" y="350">two ionized wings · purple dots = Chandra X-ray sources</text>
+</g>
+</svg>

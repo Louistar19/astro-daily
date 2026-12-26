@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-25 · 圣诞——星星怎么发光**
+**2026-12-26 · 在 L2 的五年，与一位雪天使**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Shady Edges: Limb Darkening](content/en/professional/2026/2026-12-25-limb-darkening.md) | [边缘发暗的星星](content/zh-CN/professional/2026/2026-12-25-limb-darkening.md) |
-| ✨ 科普轨 | [A Christmas Tree of Young Stars](content/en/popular/2026/2026-12-25-christmas-tree-cluster.md) | [一棵由年轻恒星挂成的圣诞树](content/zh-CN/popular/2026/2026-12-25-christmas-tree-cluster.md) |
+| 🔭 专业轨 | [Five Years at L2](content/en/professional/2026/2026-12-26-five-years-at-l2.md) | [在 L2 的五年](content/zh-CN/professional/2026/2026-12-26-five-years-at-l2.md) |
+| ✨ 科普轨 | [A Snow Angel With Two Glowing Wings](content/en/popular/2026/2026-12-26-snow-angel-s106.md) | [一位展开双翼的雪天使](content/zh-CN/popular/2026/2026-12-26-snow-angel-s106.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 
