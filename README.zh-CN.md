@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-26 · 在 L2 的五年，与一位雪天使**
+**2026-12-27 · 满一周：沉睡的巨人，与 Millet 的《星夜》**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Five Years at L2](content/en/professional/2026/2026-12-26-five-years-at-l2.md) | [在 L2 的五年](content/zh-CN/professional/2026/2026-12-26-five-years-at-l2.md) |
-| ✨ 科普轨 | [A Snow Angel With Two Glowing Wings](content/en/popular/2026/2026-12-26-snow-angel-s106.md) | [一位展开双翼的雪天使](content/zh-CN/popular/2026/2026-12-26-snow-angel-s106.md) |
+| 🔭 专业轨 | [Sleeping Giants](content/en/professional/2026/2026-12-27-sleeping-giants.md) | [沉睡的巨人](content/zh-CN/professional/2026/2026-12-27-sleeping-giants.md) |
+| ✨ 科普轨 | [Millet’s Starry Night](content/en/popular/2026/2026-12-27-millet-starry-night.md) | [Millet 的《星夜》](content/zh-CN/popular/2026/2026-12-27-millet-starry-night.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 

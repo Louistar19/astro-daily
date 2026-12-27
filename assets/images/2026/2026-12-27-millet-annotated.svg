@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#10182e"/>
+<rect y="330" width="800" height="120" fill="#1a2418"/>
+<circle cx="150" cy="120" r="7" fill="#fff"/>
+<circle cx="150" cy="120" r="16" fill="#cfe0ff" opacity="0.35"/>
+<text x="150" y="88" fill="#dfe6ff" font-family="sans-serif" font-size="19" text-anchor="middle">Sirius · left</text>
+<g fill="#fff"><circle cx="600" cy="110" r="4"/><circle cx="635" cy="125" r="4"/><circle cx="670" cy="140" r="4"/><circle cx="640" cy="175" r="3"/><circle cx="650" cy="205" r="3"/></g>
+<text x="635" y="78" fill="#dfe6ff" font-family="sans-serif" font-size="19" text-anchor="middle">Orion belt &amp; sword · right</text>
+<path d="M330 70 L420 130" stroke="#ffe9a8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="420" cy="130" r="4" fill="#ffe9a8"/>
+<text x="375" y="58" fill="#ffe9a8" font-family="sans-serif" font-size="19" text-anchor="middle">meteor</text>
+<path d="M360 450 Q400 380 430 335" fill="none" stroke="#8a7a5a" stroke-width="10"/>
+<g fill="#0d120c"><rect x="520" y="300" width="14" height="42"/><circle cx="527" cy="292" r="26"/><rect x="580" y="312" width="46" height="16"/><circle cx="592" cy="334" r="9"/><circle cx="616" cy="334" r="9"/></g>
+<text x="575" y="372" fill="#c9d4c0" font-family="sans-serif" font-size="17" text-anchor="middle">trees &amp; cart silhouette</text>
+<text x="400" y="428" fill="#dfe6ff" font-family="sans-serif" font-size="19" text-anchor="middle">Barbizon, ca. 1850 — a sky before light pollution</text>
+</svg>

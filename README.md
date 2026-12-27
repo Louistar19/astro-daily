@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-26 · Five years at L2, and a snow angel**
+**2026-12-27 · One week: sleeping giants, and Millet’s starry night**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [Five Years at L2](content/en/professional/2026/2026-12-26-five-years-at-l2.md) | [在 L2 的五年](content/zh-CN/professional/2026/2026-12-26-five-years-at-l2.md) |
-| ✨ Popular | [A Snow Angel With Two Glowing Wings](content/en/popular/2026/2026-12-26-snow-angel-s106.md) | [一位展开双翼的雪天使](content/zh-CN/popular/2026/2026-12-26-snow-angel-s106.md) |
+| 🔭 Professional | [Sleeping Giants](content/en/professional/2026/2026-12-27-sleeping-giants.md) | [沉睡的巨人](content/zh-CN/professional/2026/2026-12-27-sleeping-giants.md) |
+| ✨ Popular | [Millet’s Starry Night](content/en/popular/2026/2026-12-27-millet-starry-night.md) | [Millet 的《星夜》](content/zh-CN/popular/2026/2026-12-27-millet-starry-night.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 

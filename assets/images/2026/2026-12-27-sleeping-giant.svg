@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#0b1026"/>
+<circle cx="120" cy="70" r="2" fill="#fff"/><circle cx="700" cy="60" r="2" fill="#fff"/><circle cx="640" cy="380" r="2" fill="#fff"/><circle cx="90" cy="360" r="2" fill="#fff"/><circle cx="400" cy="50" r="1.5" fill="#fff"/>
+<ellipse cx="400" cy="225" rx="230" ry="95" fill="none" stroke="#7aa2ff" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="400" cy="225" r="26" fill="#000" stroke="#445" stroke-width="2"/>
+<text x="400" y="285" fill="#aebfff" font-family="sans-serif" font-size="19" text-anchor="middle">dormant black hole · invisible</text>
+<circle cx="612" cy="180" r="17" fill="#ffd76a"/>
+<circle cx="612" cy="180" r="30" fill="#ffd76a" opacity="0.25"/>
+<text x="612" y="140" fill="#ffe9a8" font-family="sans-serif" font-size="19" text-anchor="middle">bright star wobbles</text>
+<path d="M560 150 Q612 118 664 150" fill="none" stroke="#ffd76a" stroke-width="3" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6 Z" fill="#ffd76a"/></marker></defs>
+<text x="400" y="415" fill="#dfe6ff" font-family="sans-serif" font-size="20" text-anchor="middle">Gaia measures the wobble → weighs the unseen giant</text>
+</svg>
