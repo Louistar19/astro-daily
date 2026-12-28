@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Geminid meteor trails extended back to their radiant">
+<rect width="800" height="420" fill="#0b1026"/>
+<g fill="#fff"><circle cx="80" cy="60" r="2"/><circle cx="200" cy="40" r="2"/><circle cx="700" cy="70" r="2"/><circle cx="620" cy="330" r="2"/><circle cx="120" cy="340" r="2"/><circle cx="420" cy="50" r="2"/></g>
+<circle cx="560" cy="130" r="7" fill="#ffe9b0"/><circle cx="600" cy="105" r="6" fill="#ffe9b0"/>
+<text x="580" y="85" fill="#fff" font-size="16" text-anchor="middle">Pollux · Castor</text>
+<circle cx="580" cy="118" r="30" fill="none" stroke="#ff9f43" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="580" y="175" fill="#ffcf99" font-size="16" text-anchor="middle">radiant</text>
+<g stroke="#9fd0ff" stroke-width="3" stroke-linecap="round">
+<line x1="580" y1="118" x2="180" y2="300"/><line x1="580" y1="118" x2="300" y2="360"/>
+<line x1="580" y1="118" x2="90" y2="180"/><line x1="580" y1="118" x2="430" y2="380"/>
+<line x1="580" y1="118" x2="700" y2="320"/>
+</g>
+<g stroke="#fff" stroke-width="4" stroke-linecap="round">
+<line x1="260" y1="264" x2="180" y2="300"/><line x1="368" y1="302" x2="300" y2="360"/>
+<line x1="188" y1="156" x2="90" y2="180"/><line x1="490" y1="322" x2="430" y2="380"/>
+</g>
+<text x="400" y="40" fill="#fff" font-size="20" text-anchor="middle">Extend the trails back — they meet at the radiant</text>
+<text x="180" y="400" fill="#cfe6ff" font-size="15">sand from asteroid 3200 Phaethon</text>
+</svg>

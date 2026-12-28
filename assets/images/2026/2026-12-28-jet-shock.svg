@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Plasma blob travelling down an AGN jet to a transition shock">
+<rect width="800" height="420" fill="#0b1026"/>
+<circle cx="90" cy="210" r="34" fill="#000" stroke="#f5c542" stroke-width="3"/>
+<ellipse cx="90" cy="210" rx="58" ry="16" fill="none" stroke="#f5c542" stroke-width="2" opacity="0.7"/>
+<text x="90" y="285" fill="#fff" font-size="16" text-anchor="middle">black hole</text>
+<path d="M124 196 Q 300 150 470 168 L 760 120 L 760 300 L 470 252 Q 300 270 124 224 Z" fill="#3a6ea5" opacity="0.45"/>
+<path d="M124 210 Q 300 205 470 210 L 760 210" stroke="#9fd0ff" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<line x1="470" y1="120" x2="470" y2="300" stroke="#ff9f43" stroke-width="4"/>
+<circle cx="300" cy="205" r="16" fill="#ffd166"/>
+<circle cx="470" cy="210" r="26" fill="#ff9f43" opacity="0.85"/>
+<path d="M330 205 L 425 208" stroke="#ffd166" stroke-width="3" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L9 3 L0 6 Z" fill="#ffd166"/></marker></defs>
+<text x="290" y="150" fill="#fff" font-size="16" text-anchor="middle">parabolic jet</text>
+<text x="615" y="150" fill="#fff" font-size="16" text-anchor="middle">conical jet</text>
+<text x="470" y="335" fill="#ffcf99" font-size="16" text-anchor="middle">transition shock → flare</text>
+<text x="300" y="250" fill="#ffe9b0" font-size="15" text-anchor="middle">plasma blob</text>
+<text x="400" y="45" fill="#fff" font-size="20" text-anchor="middle">A blob flies out, hits the shock, and flares</text>
+</svg>

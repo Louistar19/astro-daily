@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-27 · One week: sleeping giants, and Millet’s starry night**
+**2026-12-28 · Tracing light back: jet flares, and Geminids over a waterfall**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [Sleeping Giants](content/en/professional/2026/2026-12-27-sleeping-giants.md) | [沉睡的巨人](content/zh-CN/professional/2026/2026-12-27-sleeping-giants.md) |
-| ✨ Popular | [Millet’s Starry Night](content/en/popular/2026/2026-12-27-millet-starry-night.md) | [Millet 的《星夜》](content/zh-CN/popular/2026/2026-12-27-millet-starry-night.md) |
+| 🔭 Professional | [When a Jet Flings a Blob](content/en/professional/2026/2026-12-28-agn-jet-flares.md) | [当喷流甩出一团等离子体](content/zh-CN/professional/2026/2026-12-28-agn-jet-flares.md) |
+| ✨ Popular | [A Hundred Meteors over a Waterfall](content/en/popular/2026/2026-12-28-geminids-mangyu.md) | [瀑布上空的一百颗流星](content/zh-CN/popular/2026/2026-12-28-geminids-mangyu.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 

@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-27 · 满一周：沉睡的巨人，与 Millet 的《星夜》**
+**2026-12-28 · 追溯光的来路：喷流耀发，与瀑布上空的双子座流星**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Sleeping Giants](content/en/professional/2026/2026-12-27-sleeping-giants.md) | [沉睡的巨人](content/zh-CN/professional/2026/2026-12-27-sleeping-giants.md) |
-| ✨ 科普轨 | [Millet’s Starry Night](content/en/popular/2026/2026-12-27-millet-starry-night.md) | [Millet 的《星夜》](content/zh-CN/popular/2026/2026-12-27-millet-starry-night.md) |
+| 🔭 专业轨 | [When a Jet Flings a Blob](content/en/professional/2026/2026-12-28-agn-jet-flares.md) | [当喷流甩出一团等离子体](content/zh-CN/professional/2026/2026-12-28-agn-jet-flares.md) |
+| ✨ 科普轨 | [A Hundred Meteors over a Waterfall](content/en/popular/2026/2026-12-28-geminids-mangyu.md) | [瀑布上空的一百颗流星](content/zh-CN/popular/2026/2026-12-28-geminids-mangyu.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 
