@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="sans-serif">
+<rect width="800" height="520" fill="#0b1026"/>
+<circle cx="400" cy="260" r="190" fill="none" stroke="#9fd8ff" stroke-width="3"/>
+<circle cx="400" cy="260" r="70" fill="none" stroke="#ffb3d9" stroke-width="10" opacity="0.7"/>
+<circle cx="400" cy="260" r="34" fill="#f5f3ce"/>
+<circle cx="210" cy="260" r="16" fill="#ffe9a8"/><circle cx="590" cy="260" r="16" fill="#ffe9a8"/>
+<path d="M 310 78 Q 400 30 490 78" fill="none" stroke="#a8ffd8" stroke-width="4"/>
+<path d="M 310 442 Q 400 490 490 442" fill="none" stroke="#a8ffd8" stroke-width="4"/>
+<text x="400" y="266" font-size="15" text-anchor="middle" fill="#333">Moon</text>
+<text x="400" y="150" fill="#ffb3d9" font-size="17" text-anchor="middle">corona</text>
+<text x="615" y="130" fill="#9fd8ff" font-size="17">22° halo</text>
+<text x="120" y="230" fill="#ffe9a8" font-size="17">moon dog</text>
+<text x="600" y="230" fill="#ffe9a8" font-size="17">moon dog</text>
+<text x="400" y="24" fill="#a8ffd8" font-size="17" text-anchor="middle">upper tangent arc</text>
+<text x="400" y="512" fill="#a8ffd8" font-size="17" text-anchor="middle">lower tangent arc</text>
+</svg>

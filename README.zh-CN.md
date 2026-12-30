@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-28 · 追溯光的来路：喷流耀发，与瀑布上空的双子座流星**
+**2026-12-29 · 图案与结构：小红点连点成图，与戴冰环的月亮**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [When a Jet Flings a Blob](content/en/professional/2026/2026-12-28-agn-jet-flares.md) | [当喷流甩出一团等离子体](content/zh-CN/professional/2026/2026-12-28-agn-jet-flares.md) |
-| ✨ 科普轨 | [A Hundred Meteors over a Waterfall](content/en/popular/2026/2026-12-28-geminids-mangyu.md) | [瀑布上空的一百颗流星](content/zh-CN/popular/2026/2026-12-28-geminids-mangyu.md) |
+| 🔭 专业轨 | [Connect the Little Red Dots](content/en/professional/2026/2026-12-29-little-red-dots.md) | [连点成图](content/zh-CN/professional/2026/2026-12-29-little-red-dots.md) |
+| ✨ 科普轨 | [The Moon, Wearing Rings of Ice](content/en/popular/2026/2026-12-29-moon-halo-manitoba.md) | [月亮戴上了冰做的环](content/zh-CN/popular/2026/2026-12-29-moon-halo-manitoba.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 

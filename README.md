@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-28 · Tracing light back: jet flares, and Geminids over a waterfall**
+**2026-12-29 · Patterns and structure: little red dots, and a moon in rings of ice**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [When a Jet Flings a Blob](content/en/professional/2026/2026-12-28-agn-jet-flares.md) | [当喷流甩出一团等离子体](content/zh-CN/professional/2026/2026-12-28-agn-jet-flares.md) |
-| ✨ Popular | [A Hundred Meteors over a Waterfall](content/en/popular/2026/2026-12-28-geminids-mangyu.md) | [瀑布上空的一百颗流星](content/zh-CN/popular/2026/2026-12-28-geminids-mangyu.md) |
+| 🔭 Professional | [Connect the Little Red Dots](content/en/professional/2026/2026-12-29-little-red-dots.md) | [连点成图](content/zh-CN/professional/2026/2026-12-29-little-red-dots.md) |
+| ✨ Popular | [The Moon, Wearing Rings of Ice](content/en/popular/2026/2026-12-29-moon-halo-manitoba.md) | [月亮戴上了冰做的环](content/zh-CN/popular/2026/2026-12-29-moon-halo-manitoba.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 
