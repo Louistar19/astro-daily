@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="sans-serif">
+<rect width="800" height="520" fill="#0b1026"/>
+<circle cx="120" cy="80" r="2" fill="#fff"/><circle cx="300" cy="50" r="2" fill="#fff"/><circle cx="520" cy="90" r="2" fill="#fff"/><circle cx="680" cy="60" r="2" fill="#fff"/><circle cx="430" cy="140" r="2" fill="#fff"/>
+<g stroke="#a8ffd8" stroke-width="3" stroke-linecap="round">
+<path d="M 180 70 L 260 150"/><path d="M 350 40 L 430 120"/><path d="M 560 80 L 640 160"/><path d="M 660 150 L 720 210"/><path d="M 250 160 L 320 230"/>
+</g>
+<path d="M 0 360 Q 400 320 800 360 L 800 520 L 0 520 Z" fill="#141a33"/>
+<path d="M 360 520 L 392 355 L 408 355 L 440 520 Z" fill="#232c52"/>
+<path d="M 400 520 L 400 360" stroke="#ffe9a8" stroke-width="3" stroke-dasharray="14 12"/>
+<text x="400" y="345" fill="#9fd8ff" font-size="17" text-anchor="middle">horizon · Carina Nebula + Milky Way</text>
+<text x="400" y="40" fill="#a8ffd8" font-size="17" text-anchor="middle">Geminids · 40-minute composite</text>
+<text x="130" y="500" fill="#cfe8ff" font-size="15">parent body: 3200 Phaethon</text>
+<text x="560" y="500" fill="#ffe9a8" font-size="15">the road to a new year</text>
+</svg>

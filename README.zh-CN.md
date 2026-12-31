@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-29 · 图案与结构：小红点连点成图，与戴冰环的月亮**
+**2026-12-31 · 跨年特别版：婴儿行星系统的尘埃，与通往新年之路上的流星**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Connect the Little Red Dots](content/en/professional/2026/2026-12-29-little-red-dots.md) | [连点成图](content/zh-CN/professional/2026/2026-12-29-little-red-dots.md) |
-| ✨ 科普轨 | [The Moon, Wearing Rings of Ice](content/en/popular/2026/2026-12-29-moon-halo-manitoba.md) | [月亮戴上了冰做的环](content/zh-CN/popular/2026/2026-12-29-moon-halo-manitoba.md) |
+| 🔭 专业轨 | [Dust Around a Baby Planetary System](content/en/professional/2026/2026-12-31-hr4796-debris-disk.md) | [婴儿行星系统的尘埃](content/zh-CN/professional/2026/2026-12-31-hr4796-debris-disk.md) |
+| ✨ 科普轨 | [Geminids Above the Road to a New Year](content/en/popular/2026/2026-12-31-road-to-new-year.md) | [通往新年的路上，流星如雨](content/zh-CN/popular/2026/2026-12-31-road-to-new-year.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 

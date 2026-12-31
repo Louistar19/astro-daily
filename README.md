@@ -20,12 +20,12 @@ In the age of AI, may we keep alive the romance of looking up at the stars, the 
 
 ## Latest issue
 
-**2026-12-29 · Patterns and structure: little red dots, and a moon in rings of ice**
+**2026-12-31 · New Year Special: dust around a baby planetary system, and meteors over the road to a new year**
 
 | Track | English | 中文对照 |
 |---|---|---|
-| 🔭 Professional | [Connect the Little Red Dots](content/en/professional/2026/2026-12-29-little-red-dots.md) | [连点成图](content/zh-CN/professional/2026/2026-12-29-little-red-dots.md) |
-| ✨ Popular | [The Moon, Wearing Rings of Ice](content/en/popular/2026/2026-12-29-moon-halo-manitoba.md) | [月亮戴上了冰做的环](content/zh-CN/popular/2026/2026-12-29-moon-halo-manitoba.md) |
+| 🔭 Professional | [Dust Around a Baby Planetary System](content/en/professional/2026/2026-12-31-hr4796-debris-disk.md) | [婴儿行星系统的尘埃](content/zh-CN/professional/2026/2026-12-31-hr4796-debris-disk.md) |
+| ✨ Popular | [Geminids Above the Road to a New Year](content/en/popular/2026/2026-12-31-road-to-new-year.md) | [通往新年的路上，流星如雨](content/zh-CN/popular/2026/2026-12-31-road-to-new-year.md) |
 
 🌌 [Leave a little piece of your day in today's check-in](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in) — everything optional, even an empty check-in counts.
 
