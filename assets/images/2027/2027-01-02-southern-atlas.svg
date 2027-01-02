@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="sans-serif">
+<rect width="800" height="520" fill="#0b1026"/>
+<text x="400" y="42" fill="#cfe8ff" font-size="18" text-anchor="middle">An atlas of the southern summer sky</text>
+<!-- Milky Way arch -->
+<path d="M 40 380 Q 400 40 760 380" fill="none" stroke="#e3b8ff" stroke-width="26" opacity="0.28" stroke-linecap="round"/>
+<path d="M 40 380 Q 400 40 760 380" fill="none" stroke="#cfe8ff" stroke-width="3" stroke-dasharray="2 9" opacity="0.8"/>
+<text x="400" y="120" fill="#e3b8ff" font-size="15" text-anchor="middle">Milky Way</text>
+<!-- Sirius -->
+<circle cx="400" cy="215" r="9" fill="#dff2ff"/>
+<path d="M 400 192 L 400 238 M 377 215 L 423 215" stroke="#dff2ff" stroke-width="2"/>
+<text x="400" y="262" fill="#dff2ff" font-size="15" text-anchor="middle">Sirius · 8.6 ly</text>
+<!-- nebulae labels -->
+<circle cx="170" cy="270" r="16" fill="#ffb37a" opacity="0.35"/>
+<text x="170" y="310" fill="#ffb37a" font-size="13" text-anchor="middle">Gum Nebula</text>
+<circle cx="590" cy="255" r="14" fill="#a8ffd8" opacity="0.35"/>
+<text x="590" y="295" fill="#a8ffd8" font-size="13" text-anchor="middle">Carina Nebula</text>
+<!-- Magellanic Clouds -->
+<ellipse cx="660" cy="370" rx="30" ry="15" fill="#ffe9a8" opacity="0.75"/>
+<ellipse cx="715" cy="395" rx="18" ry="10" fill="#ffe9a8" opacity="0.6"/>
+<text x="685" y="432" fill="#ffe9a8" font-size="14" text-anchor="middle">Magellanic Clouds · &gt;100,000 ly</text>
+<!-- coast -->
+<path d="M 0 440 L 800 440 L 800 520 L 0 520 Z" fill="#101a38"/>
+<text x="140" y="478" fill="#9fd8ff" font-size="14" text-anchor="middle">Te Arai coast, New Zealand · 11 hours, many nights</text>
+<text x="400" y="508" fill="#9fd8ff" font-size="15" text-anchor="middle">one frame · distances differing by &gt;10,000×</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="sans-serif">
+<rect width="800" height="520" fill="#0b1026"/>
+<circle cx="110" cy="65" r="2" fill="#fff"/><circle cx="320" cy="45" r="2" fill="#fff"/><circle cx="540" cy="80" r="2" fill="#fff"/><circle cx="700" cy="50" r="2" fill="#fff"/>
+<text x="400" y="40" fill="#cfe8ff" font-size="18" text-anchor="middle">27 launches · one rooftop · one year</text>
+<g fill="none" stroke-width="3" stroke-linecap="round">
+<path d="M 600 350 Q 520 150 300 95" stroke="#ffd9a8"/>
+<path d="M 620 350 Q 560 120 360 70" stroke="#ffb37a"/>
+<path d="M 580 350 Q 470 190 240 140" stroke="#a8ffd8"/>
+<path d="M 640 350 Q 610 170 440 90" stroke="#9fd8ff"/>
+<path d="M 560 350 Q 430 230 190 195" stroke="#e3b8ff"/>
+<path d="M 610 350 Q 540 210 330 150" stroke="#ffe9a8"/>
+</g>
+<g fill="#fff">
+<circle cx="300" cy="95" r="4"/><circle cx="360" cy="70" r="4"/><circle cx="240" cy="140" r="4"/><circle cx="440" cy="90" r="4"/><circle cx="190" cy="195" r="4"/><circle cx="330" cy="150" r="4"/>
+</g>
+<path d="M 0 350 L 800 350 L 800 520 L 0 520 Z" fill="#101a38"/>
+<g stroke-width="2" opacity="0.55" fill="none">
+<path d="M 600 365 Q 520 450 330 478" stroke="#ffd9a8"/>
+<path d="M 620 365 Q 560 470 380 492" stroke="#ffb37a"/>
+<path d="M 580 365 Q 480 435 270 460" stroke="#a8ffd8"/>
+</g>
+<path d="M 70 350 L 95 315 L 145 315 L 160 350 Z" fill="#232c52"/>
+<text x="115" y="305" fill="#cfe8ff" font-size="14" text-anchor="middle">Orlando rooftop</text>
+<rect x="588" y="332" width="42" height="18" fill="#2c3a6e"/>
+<text x="609" y="322" fill="#ffe9a8" font-size="14" text-anchor="middle">launch pads · 80+ km</text>
+<text x="400" y="505" fill="#9fd8ff" font-size="15" text-anchor="middle">Lake Eola · trajectories registered into one picture</text>
+</svg>

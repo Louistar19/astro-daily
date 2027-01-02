@@ -20,12 +20,12 @@
 
 ## 最新一期
 
-**2026-12-31 · 跨年特别版：婴儿行星系统的尘埃，与通往新年之路上的流星**
+**2027-01-02 · 南天夏夜图集，与并不光滑的星流**
 
 | 轨道 | English | 中文对照 |
 |---|---|---|
-| 🔭 专业轨 | [Dust Around a Baby Planetary System](content/en/professional/2026/2026-12-31-hr4796-debris-disk.md) | [婴儿行星系统的尘埃](content/zh-CN/professional/2026/2026-12-31-hr4796-debris-disk.md) |
-| ✨ 科普轨 | [Geminids Above the Road to a New Year](content/en/popular/2026/2026-12-31-road-to-new-year.md) | [通往新年的路上，流星如雨](content/zh-CN/popular/2026/2026-12-31-road-to-new-year.md) |
+| 🔭 专业轨 | [No Smooth Sailing: Stellar Streams](content/en/professional/2027/2027-01-02-stellar-streams.md) | [星流并不光滑](content/zh-CN/professional/2027/2027-01-02-stellar-streams.md) |
+| ✨ 科普轨 | [An Atlas of the Southern Summer Sky](content/en/popular/2027/2027-01-02-southern-atlas.md) | [南天夏夜图集](content/zh-CN/popular/2027/2027-01-02-southern-atlas.md) |
 
 🌌 [来今天的打卡帖留一小片日子](https://github.com/Louistar19/astro-daily/discussions/categories/daily-check-in)——什么都可以不填，来了就算数。
 

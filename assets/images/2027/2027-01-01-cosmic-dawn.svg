@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="sans-serif">
+<rect width="800" height="520" fill="#0b1026"/>
+<circle cx="90" cy="70" r="2" fill="#fff"/><circle cx="240" cy="45" r="2" fill="#fff"/><circle cx="560" cy="60" r="2" fill="#fff"/><circle cx="710" cy="95" r="2" fill="#fff"/><circle cx="420" cy="110" r="2" fill="#fff"/>
+<text x="400" y="42" fill="#ffd9a8" font-size="19" text-anchor="middle">cosmic dawn · z ≈ 10 · first 500 million years</text>
+<g>
+<circle cx="210" cy="210" r="52" fill="none" stroke="#5b8cff" stroke-width="3" stroke-dasharray="8 7"/>
+<text x="210" y="218" fill="#5b8cff" font-size="34" text-anchor="middle">✕</text>
+<text x="210" y="305" fill="#9fc2ff" font-size="16" text-anchor="middle">blue filter: dropout</text>
+<text x="210" y="328" fill="#9fc2ff" font-size="14" text-anchor="middle">hydrogen absorbs the blue</text>
+</g>
+<path d="M 285 210 L 470 210" stroke="#ffe9a8" stroke-width="3" stroke-dasharray="12 9"/>
+<text x="378" y="192" fill="#ffe9a8" font-size="15" text-anchor="middle">Lyman break → infrared</text>
+<g>
+<circle cx="590" cy="210" r="58" fill="#3a1408"/>
+<circle cx="590" cy="210" r="34" fill="#ff7a3c"/>
+<circle cx="590" cy="210" r="16" fill="#ffd9a8"/>
+<g stroke="#ffb37a" stroke-width="3" stroke-linecap="round">
+<path d="M 590 128 L 590 100"/><path d="M 590 292 L 590 320"/><path d="M 508 210 L 480 210"/><path d="M 672 210 L 700 210"/>
+<path d="M 532 152 L 512 132"/><path d="M 648 152 L 668 132"/><path d="M 532 268 L 512 288"/><path d="M 648 268 L 668 288"/>
+</g>
+<text x="590" y="360" fill="#ffb37a" font-size="16" text-anchor="middle">red filter: Roman-EDFS-z10 shines</text>
+<text x="590" y="383" fill="#ffb37a" font-size="14" text-anchor="middle">M_UV = -22.5 · maybe brightest at z &gt; 9</text>
+</g>
+<path d="M 120 455 Q 260 410 400 448 T 680 430" fill="none" stroke="#a8ffd8" stroke-width="3"/>
+<text x="400" y="492" fill="#a8ffd8" font-size="15" text-anchor="middle">bursty star formation: flashes, not a steady simmer</text>
+</svg>
